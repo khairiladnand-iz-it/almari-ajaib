@@ -1,0 +1,8 @@
+Almari Ajaib
+© 2026 Khairil Izwan. Hak cipta terpelihara. All rights reserved.
+
+Demo ini boleh dimain secara percuma di laman rasminya. Kod, watak, gambar, muzik dan reka bentuknya tidak boleh disalin, diubah, diedar semula atau dijual tanpa kebenaran bertulis.
+
+You may play this demo for free on its official page. Its code, characters, images, music and design may not be copied, modified, redistributed or sold without written permission.
+
+Perisian pihak ketiga mengikut lesennya sendiri; lihat folder "lesen" (three.js: MIT, fon Baloo: SIL OFL).
